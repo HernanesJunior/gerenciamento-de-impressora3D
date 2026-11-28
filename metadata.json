@@ -1,0 +1,6 @@
+{
+  "name": "Forja 3D — Gestão para Impressão 3D",
+  "description": "Sistema completo para gestão de empresa de impressão 3D: calculadora de custos, clientes, catálogo de produtos, estoque, orçamentos em PDF, pedidos, dashboard financeiro e dados da empresa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
